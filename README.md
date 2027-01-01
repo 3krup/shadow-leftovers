@@ -2,7 +2,7 @@
 
 **Finding self-deleting code on Windows by reading the leftover return addresses on the CET shadow stack.**
 
-📝 Blog post: [Finding Self-Deleting Code with Windows Shadow Stack Leftovers](https://ekrup.xyz/Blog/Shadow-Stack-Leftovers)
+Blog post: [Finding Self-Deleting Code with Windows Shadow Stack Leftovers](https://ekrup.xyz/Blog/Shadow-Stack-Leftovers)
 
 ## What is this about
 
